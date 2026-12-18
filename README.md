@@ -13,6 +13,6 @@ I build backend services and apps in Python and TypeScript, with automated tests
 Python · TypeScript · Dart · Django · FastAPI · Fastify · PostgreSQL · Supabase · Docker · GitHub Actions
 
 ## Certifications
-CompTIA Security+, Network+, A+ · ITIL Foundation · Cisco ICND1
+CompTIA Security+, Network+, A+ · ITIL Foundation · Cisco ICND1, Tinking intro Caracter, Introduction to Cybersecurity (Cisco)
 
 📫 [LinkedIn]www.linkedin.com/in/andrei-murug-105a7a120)
